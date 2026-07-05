@@ -1,3 +1,4 @@
+
 # DecodeLabs Cloud Computing Internship
 **Batch 2026 | AWS Track**
 
@@ -78,3 +79,5 @@ DecodeLabs-Internship/
 
 > *"The absolute best way to master Cloud Computing is through hands-on practice, not just theory."*
 > — DecodeLabs Training Kit
+
+
